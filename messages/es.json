@@ -1,0 +1,140 @@
+{
+  "common": {
+    "productName": "App de finanzas personales",
+    "legalName": "el responsable del sitio (nombre legal por completar)",
+    "skipToContent": "Saltar al contenido",
+    "retry": "Reintentar",
+    "loading": "Cargando",
+    "errorTitle": "No se pudo cargar",
+    "errorBody": "Algo falló. Reintentá en un momento."
+  },
+  "nav": {
+    "home": "Inicio",
+    "features": "Qué podés hacer",
+    "howItWorks": "Cómo funciona",
+    "pricing": "Precio",
+    "faq": "Preguntas",
+    "enter": "Entrar",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "primaryLabel": "Secciones de la página"
+  },
+  "seo": {
+    "homeTitle": "App de finanzas personales para Guatemala",
+    "homeDescription": "App privada de finanzas personales para una persona. Registrá gastos e ingresos desde el celular, poné límites por categoría y seguí metas de ahorro. Español de Guatemala. No es un banco.",
+    "privacyTitle": "Privacidad (borrador)",
+    "privacyDescription": "Borrador del aviso de privacidad de esta app de finanzas personales. No es una política vigente. La app es privada: hace falta entrar para ver tus datos.",
+    "termsTitle": "Términos (borrador)",
+    "termsDescription": "Borrador de los términos de uso de esta app de finanzas personales. No es un contrato vigente. No es un banco ni un servicio de inversión.",
+    "llmsTxt": "Sitio público de una app privada de finanzas personales para una persona, pensada para Guatemala (textos es-GT) y uso diario en el celular. Sirve para registrar gastos e ingresos, poner límites por categoría (avisos al 80, 90 y 100 %), seguir metas de ahorro y guardar facturas y garantías. No es un banco, no es Excel, no es una app de inversión ni de cripto, y no se conecta sola a cuentas bancarias: las cuentas son etiquetas y los movimientos los registra la persona. No hay precio publicado en esta página. La app exige inicio de sesión; esta landing es pública e indexable. Rutas: / (home), /privacy y /terms (borradores). Nombre de producto final, paleta y logo aún no están elegidos."
+  },
+  "hero": {
+    "title": "Finanzas personales para una persona, desde el celular",
+    "lead": "Registrá gastos e ingresos, poné límites por categoría, seguí metas de ahorro y guardá facturas y garantías. App privada, en español de Guatemala. No es un banco ni una hoja de cálculo.",
+    "primaryAction": "Entrar a la app",
+    "secondaryAction": "Ver cómo funciona"
+  },
+  "features": {
+    "title": "Qué podés hacer",
+    "lead": "Cuatro cosas, todos los días, sin Excel.",
+    "transactionsTitle": "Gastos e ingresos",
+    "transactionsBody": "Registrá cada movimiento con una cuenta (etiqueta: efectivo, banco o tarjeta) y una categoría. El mes se lee de un vistazo: ingresos, gastos y balance.",
+    "limitsTitle": "Límites por categoría",
+    "limitsBody": "Poné un tope. La app avisa al 80, 90 y 100 %. Te informa cuánto llevás; no te regaña.",
+    "goalsTitle": "Metas de ahorro",
+    "goalsBody": "Definí una meta y seguí el avance. Se puede alentar el progreso. No promete rendimientos ni invierte tu dinero.",
+    "archiveTitle": "Facturas y garantías",
+    "archiveBody": "Guardá facturas y garantías para encontrarlas después y ver las que están por vencer.",
+    "notTitle": "Qué no es",
+    "notBody": "No es un banco. No es Excel. No es una app de inversión ni de cripto. No se conecta sola a tu banco: vos registrás los movimientos."
+  },
+  "howItWorks": {
+    "title": "Cómo funciona",
+    "lead": "Tres pasos. El primero es entrar; tus números no están en esta página.",
+    "step1Title": "Entrá",
+    "step1Body": "La app es privada. Iniciá sesión para ver y registrar tus datos. Esta landing no muestra tus movimientos.",
+    "step2Title": "Registrá el primer movimiento",
+    "step2Body": "Creá al menos una cuenta (una etiqueta) y una categoría. Sin eso no se puede guardar un gasto o un ingreso.",
+    "step3Title": "Poné un límite o una meta",
+    "step3Body": "Usala en el día a día desde el celular. Los montos salen en la moneda de tu perfil."
+  },
+  "pricing": {
+    "title": "Precio",
+    "lead": "Todavía no hay un plan de precios publicado.",
+    "body": "Esta página no inventa tarifas, pruebas gratis ni planes. Cuando Emilio publique un precio, va a estar en esta sección. Entrar a la app no implica un cobro descrito aquí."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "lead": "Respuestas cortas. Si algo aún no está definido, se dice.",
+    "whatIsQuestion": "¿Qué es esta app?",
+    "whatIsAnswer": "Una app privada de finanzas personales para una persona. Sirve para registrar gastos e ingresos, poner límites por categoría, seguir metas de ahorro y guardar facturas y garantías. Se usa en el celular, con textos en español de Guatemala.",
+    "whoQuestion": "¿Para quién es?",
+    "whoAnswer": "Para jóvenes y adultos jóvenes (más o menos 18 a 35 años) que viven con el celular y quieren ordenar su dinero sin hojas de cálculo. No hace falta ser experto en finanzas.",
+    "bankQuestion": "¿Es un banco?",
+    "bankAnswer": "No. No abre cuentas bancarias, no mueve dinero entre bancos y no es una billetera. Solo registra lo que vos anotes.",
+    "syncQuestion": "¿Se conecta a mi banco de Guatemala?",
+    "syncAnswer": "No. Las “cuentas” de la app son etiquetas (efectivo, banco, tarjeta). Los movimientos los registrás vos. No hay sincronización automática con un banco.",
+    "currencyQuestion": "¿En qué moneda están los montos?",
+    "currencyAnswer": "En la moneda de tu perfil. En Guatemala, en la práctica, quetzales. El símbolo no está fijo en el código de la página.",
+    "priceQuestion": "¿Cuánto cuesta?",
+    "priceAnswer": "No hay un precio publicado todavía. No hay planes ni “gratis para siempre” en este sitio hasta que Emilio lo defina.",
+    "privacyQuestion": "¿Mis datos se ven en esta página?",
+    "privacyAnswer": "No. Esta landing es pública. La app es privada: hace falta iniciar sesión para ver tus movimientos. El aviso de privacidad todavía es un borrador.",
+    "mobileQuestion": "¿Hay app en la tienda del celular?",
+    "mobileAnswer": "Está pensada para usarse en el celular desde el navegador. Este sitio no afirma que exista una app nativa en App Store o Play Store.",
+    "sharedQuestion": "¿La puedo usar con mi pareja o mi familia?",
+    "sharedAnswer": "No. Es para una persona. No hay cuentas compartidas ni roles de familia en el producto descrito hoy.",
+    "investQuestion": "¿Sirve para invertir o para cripto?",
+    "investAnswer": "No. No es una app de inversión ni de cripto. No cotiza activos ni ejecuta órdenes."
+  },
+  "cta": {
+    "title": "Entrá para ver tus números",
+    "lead": "Tus gastos no se listan aquí. La app es privada.",
+    "action": "Entrar a la app",
+    "note": "Si todavía no tenés acceso, esta página no ofrece lista de espera ni alta pública descrita."
+  },
+  "footer": {
+    "navLabel": "Enlaces del sitio",
+    "copyright": "© {year} {productName}",
+    "tagline": "App privada de finanzas personales para una persona. Guatemala.",
+    "draftLegal": "Privacidad y términos son borradores, no políticas vigentes."
+  },
+  "privacy": {
+    "title": "Aviso de privacidad",
+    "draftNotice": "Borrador. No es un aviso vigente ni asesoría legal. Emilio tiene que revisarlo y publicarlo como política antes de tratarlo como tal.",
+    "updatedLabel": "Última actualización",
+    "updatedValue": "Por completar",
+    "introTitle": "De qué se trata",
+    "introBody": "Esta página acompaña una app privada de finanzas personales para una persona. La landing es pública. Los movimientos, límites, metas, facturas y garantías viven detrás del inicio de sesión. El nombre legal del responsable está por completar.",
+    "dataTitle": "Qué datos puede haber",
+    "dataBody": "En la app, la persona puede registrar cuentas (etiquetas), categorías, gastos e ingresos, límites, metas, facturas, garantías y datos de perfil (por ejemplo moneda y zona horaria). En el inicio de sesión interviene un proveedor de identidad. Esta landing no pide esos datos de dinero.",
+    "purposeTitle": "Para qué",
+    "purposeBody": "Para que vos veas y ordenes tu propio dinero. No se describe aquí publicidad dirigida, venta de datos ni cesión a terceros que no esté firmada en una política vigente.",
+    "shareTitle": "Con quién se comparte",
+    "shareBody": "Hace falta infraestructura de hosting, de identidad (inicio de sesión) y de base de datos para que la app funcione. La lista nominal de encargados está por completar. No se afirma “nunca compartimos nada” ni un cumplimiento (PCI, ISO u otro) que no esté auditado.",
+    "rightsTitle": "Tus opciones",
+    "rightsBody": "Podés entrar, corregir lo que registraste y, cuando el producto lo permita, pedir cierre de cuenta. El canal de esas solicitudes está por completar. No se citan plazos legales que no hayamos revisado para Guatemala.",
+    "contactTitle": "Contacto",
+    "contactBody": "Canal de contacto del responsable: por completar. No hay un correo publicado en este borrador para no inventar una bandeja que nadie atiende."
+  },
+  "terms": {
+    "title": "Términos de uso",
+    "draftNotice": "Borrador. No es un contrato vigente ni asesoría legal. Emilio tiene que revisarlo antes de exigir aceptación.",
+    "updatedLabel": "Última actualización",
+    "updatedValue": "Por completar",
+    "serviceTitle": "El servicio",
+    "serviceBody": "La app permite registrar finanzas personales de una persona: movimientos, límites por categoría, metas de ahorro, facturas y garantías. Se usa sobre todo en el celular. Esta landing solo explica el producto; no opera tus números.",
+    "notServiceTitle": "Qué no incluye",
+    "notServiceBody": "No es un banco, no transfiere dinero, no asesora inversiones, no opera cripto y no sincroniza bancos. Los montos que ves son los que vos registraste.",
+    "accountTitle": "Acceso",
+    "accountBody": "Hace falta iniciar sesión. Sos responsable de esa sesión. No hay hoy un plan de precios ni un SLA de disponibilidad descritos en este sitio.",
+    "acceptableTitle": "Uso previsto",
+    "acceptableBody": "La app está pensada para tus propios registros personales. No se ofrece como herramienta multi-usuario ni como sistema contable de un negocio.",
+    "liabilityTitle": "Responsabilidad",
+    "liabilityBody": "Los totales dependen de lo que se haya registrado. Este borrador no promete que los números sustituyan a un contador, un banco o una declaración fiscal. Cualquier límite de responsabilidad lo redacta Emilio con quien corresponda; aquí no se copia un descargo genérico de otro país.",
+    "contactTitle": "Contacto",
+    "contactBody": "Canal de contacto: por completar, igual que el nombre legal del responsable."
+  }
+}
